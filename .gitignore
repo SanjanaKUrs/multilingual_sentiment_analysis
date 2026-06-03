@@ -1,0 +1,29 @@
+# Dataset files (too large for git)
+Datasets/
+*.csv
+
+# Model checkpoints
+*.pt
+*.bin
+*.safetensors
+
+# HuggingFace cache
+.cache/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python env
+venv/
+.env/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Original unorganized files (kept in notebooks/ instead)
+adasarla_natnaelg_skiranur_code_file.ipynb
+adasarla_natnaelg_skiranur_report.pdf
