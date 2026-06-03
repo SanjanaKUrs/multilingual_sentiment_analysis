@@ -80,4 +80,4 @@ multilingual-sentiment-bert/
 
 ## Authors
 
-Adasarla · Natnaelg · Skiranur
+Sanjana Kiran Urs · Akshay Kumar Dasarla · Natnael Girma Fisseha
